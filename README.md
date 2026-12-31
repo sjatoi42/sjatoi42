@@ -5,7 +5,6 @@
 <br />
 <br />
 
-<img src="https://img.shields.io/badge/Open%20to%20work-freelance%20and%20full--time-2ea44f?style=for-the-badge" alt="Open to work: freelance and full-time" />
 <img src="https://img.shields.io/badge/AI%20automation-5b63f5?style=for-the-badge" alt="AI automation" />
 <img src="https://img.shields.io/badge/Data%20analytics-0e9f8e?style=for-the-badge" alt="Data analytics" />
 <img src="https://img.shields.io/badge/Health%20Tech-334155?style=for-the-badge" alt="Health Tech" />
