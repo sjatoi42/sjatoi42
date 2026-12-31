@@ -1,59 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Shahzaman: AI automation, data analytics, biopharma and healthcare">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="Shahzaman: AI automation, data analytics and health tech">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="0.55" stop-color="#151c4a"/>
-      <stop offset="1" stop-color="#0b3340"/>
-    </linearGradient>
-    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+    <clipPath id="frame">
+      <rect width="1280" height="420" rx="28"/>
+    </clipPath>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="85"/>
+    </filter>
+    <filter id="glow" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <linearGradient id="nameFill" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#b9c0ff"/>
+      <stop offset="1" stop-color="#c7d2fe"/>
     </linearGradient>
-    <linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
-      <stop offset="0" stop-color="#7c83ff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#7c83ff"/>
-      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0.2"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
     </linearGradient>
-    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    <linearGradient id="pulse" gradientUnits="userSpaceOnUse" x1="860" y1="0" x2="1180" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
     </pattern>
-    <clipPath id="card">
-      <rect width="1200" height="280" rx="18"/>
-    </clipPath>
-    <clipPath id="typed">
-      <rect x="237" y="168" width="0" height="44">
-        <animate attributeName="width" values="0;732;732;0" keyTimes="0;0.4;0.95;1" dur="9s" repeatCount="indefinite"/>
-      </rect>
-    </clipPath>
+    <radialGradient id="fade" cx="0.5" cy="0.5" r="0.65">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1280" height="420" fill="url(#fade)"/>
+    </mask>
+    <path id="beat" d="M860 222 H930 l12 -10 l12 10 h20 l10 12 l16 -72 l18 100 l12 -40 h22 l14 -16 l16 16 H1180"/>
   </defs>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="280" fill="url(#bg)"/>
-    <rect width="1200" height="280" fill="url(#dots)"/>
-    <path d="M-20 62 C 240 6, 420 118, 620 52 S 1000 14, 1220 84" fill="none" stroke="url(#flow)" stroke-width="2" stroke-dasharray="10 14" opacity="0.75">
-      <animate attributeName="stroke-dashoffset" from="0" to="-240" dur="6s" repeatCount="indefinite"/>
-    </path>
-    <path d="M-20 238 C 220 272, 480 196, 700 242 S 1020 262, 1220 208" fill="none" stroke="url(#flow)" stroke-width="2" stroke-dasharray="10 14" opacity="0.55">
-      <animate attributeName="stroke-dashoffset" from="0" to="240" dur="7s" repeatCount="indefinite"/>
-    </path>
-    <circle cx="150" cy="45" r="5" fill="#7c83ff">
-      <animate attributeName="opacity" values="1;0.35;1" dur="3s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1050" cy="42" r="5" fill="#2dd4bf">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="3s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="120" cy="248" r="4" fill="#2dd4bf">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="4s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1085" cy="240" r="4" fill="#7c83ff">
-      <animate attributeName="opacity" values="1;0.35;1" dur="4s" repeatCount="indefinite"/>
-    </circle>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="420" fill="#080a14"/>
+    <g filter="url(#soft)">
+      <circle cx="170" cy="30" r="250" fill="#4f46e5" opacity="0.8">
+        <animateTransform attributeName="transform" type="translate" values="0 0; 100 50; 0 0" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1130" cy="410" r="270" fill="#0891b2" opacity="0.65">
+        <animateTransform attributeName="transform" type="translate" values="0 0; -120 -40; 0 0" dur="22s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="760" cy="-70" r="200" fill="#9333ea" opacity="0.5">
+        <animateTransform attributeName="transform" type="translate" values="0 0; 70 70; 0 0" dur="26s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <rect width="1280" height="420" fill="url(#grid)" mask="url(#gridMask)"/>
   </g>
-  <text x="600" y="138" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-1.5" fill="url(#name)">Shahzaman</text>
-  <g clip-path="url(#typed)">
-    <text x="237" y="198" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" fill="#9be9de" textLength="726" lengthAdjust="spacingAndGlyphs">AI automation · Data analytics · BioPharma &amp; healthcare</text>
+  <rect x="0.5" y="0.5" width="1279" height="419" rx="27.5" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="76" y="120" font-size="21" font-weight="600" letter-spacing="5" fill="#a5b4fc">AI  ·  DATA  ·  HEALTH TECH</text>
+    <text x="70" y="238" font-size="118" font-weight="800" letter-spacing="-3.5" fill="url(#nameFill)">Shahzaman</text>
+    <g font-size="33">
+      <text x="76" y="310" fill="#cbd5e1">I build</text>
+      <text x="76" y="310" opacity="1"><tspan fill-opacity="0">I build </tspan><tspan font-weight="600" fill="url(#accent)">AI agents and automation</tspan>
+        <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.29;0.333;0.96;1" dur="9s" repeatCount="indefinite"/>
+      </text>
+      <text x="76" y="310" opacity="0"><tspan fill-opacity="0">I build </tspan><tspan font-weight="600" fill="url(#accent)">data pipelines and analytics</tspan>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.333;0.373;0.623;0.666;1" dur="9s" repeatCount="indefinite"/>
+      </text>
+      <text x="76" y="310" opacity="0"><tspan fill-opacity="0">I build </tspan><tspan font-weight="600" fill="url(#accent)">tools for health tech</tspan>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.666;0.706;0.956;0.999;1" dur="9s" repeatCount="indefinite"/>
+      </text>
+    </g>
   </g>
-  <rect x="237" y="177" width="3" height="27" fill="#2dd4bf">
-    <animate attributeName="x" values="237;969;969;237" keyTimes="0;0.4;0.95;1" dur="9s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
-  </rect>
+
+  <rect x="832" y="96" width="376" height="228" rx="22" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.18"/>
+  <circle cx="862" cy="128" r="5" fill="#ffffff" fill-opacity="0.4"/>
+  <circle cx="880" cy="128" r="5" fill="#ffffff" fill-opacity="0.25"/>
+  <circle cx="898" cy="128" r="5" fill="#ffffff" fill-opacity="0.15"/>
+  <rect x="1112" y="121" width="68" height="14" rx="7" fill="#ffffff" fill-opacity="0.14"/>
+
+  <use xlink:href="#beat" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="none" stroke="url(#pulse)" stroke-linecap="round" stroke-linejoin="round">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.8;0.95;1" dur="4s" repeatCount="indefinite"/>
+    <use xlink:href="#beat" stroke-width="10" opacity="0.55" filter="url(#glow)" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0">
+      <animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.6;1" dur="4s" repeatCount="indefinite"/>
+    </use>
+    <use xlink:href="#beat" stroke-width="4" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0">
+      <animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.6;1" dur="4s" repeatCount="indefinite"/>
+    </use>
+  </g>
+  <circle r="6" fill="#ffffff">
+    <animateMotion dur="4s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.6;1">
+      <mpath xlink:href="#beat"/>
+    </animateMotion>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.8;0.95;1" dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <g fill="#ffffff" fill-opacity="0.2">
+    <rect x="860" y="290" width="12" height="14" rx="3"/>
+    <rect x="884" y="284" width="12" height="20" rx="3"/>
+    <rect x="908" y="292" width="12" height="12" rx="3"/>
+    <rect x="932" y="280" width="12" height="24" rx="3"/>
+    <rect x="956" y="288" width="12" height="16" rx="3"/>
+    <rect x="980" y="292" width="12" height="12" rx="3"/>
+    <rect x="1004" y="294" width="12" height="10" rx="3"/>
+    <rect x="1028" y="290" width="12" height="14" rx="3"/>
+    <rect x="1052" y="286" width="12" height="18" rx="3"/>
+    <rect x="1076" y="292" width="12" height="12" rx="3"/>
+    <rect x="1100" y="282" width="12" height="22" rx="3"/>
+    <rect x="1124" y="288" width="12" height="16" rx="3"/>
+    <rect x="1148" y="278" width="12" height="26" rx="3"/>
+    <rect x="1172" y="290" width="12" height="14" rx="3"/>
+  </g>
 </svg>
